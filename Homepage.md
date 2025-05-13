@@ -1,8 +1,8 @@
-🚆 TRAIN MANAGEMENT SYSTEM
+ TRAIN MANAGEMENT SYSTEM//
 Welcome to the Train Management System Wiki!
 This system is designed to efficiently manage train operations including scheduling, ticketing, real-time tracking, and resource allocation. Whether you're a developer, tester, or stakeholder, this documentation will help you understand how the system works, how to contribute, and how to get started.
 
-📖 TABLE OF CONTENTS
+TABLE OF CONTENTS
 
 *Overview
 
@@ -18,7 +18,7 @@ This system is designed to efficiently manage train operations including schedul
 
 
 
-🧭 OVERVIEW
+ OVERVIEW:
 
 1. The Train Management System is a web-based application developed to support train operators in managing:
 
@@ -34,30 +34,19 @@ This system is designed to efficiently manage train operations including schedul
 
 This project aims to streamline railway operations and improve passenger experience with automation and real-time data.
 
-🌟 FEATURES
+ FEATURES:
 
-🚉 Train and Route Scheduling
-
-🎟️ Online Ticket Booking
-
-📍 Real-time Train Tracking via GPS
-
-🧾 Automated Ticket Validation
-
-👨‍💼 Staff and Crew Management
-
-📊 Dashboard and Reporting for Admins
-
-📅 Maintenance Scheduling
-
-🔒 Secure Login and Role-Based Access
+1.Train and Route Scheduling
+2. Online Ticket Booking
+3. Real-time Train Tracking via GPS
+4.Automated Ticket Validation
+5.Staff and Crew Management
+6.Dashboard and Reporting for Admins
+7. Maintenance Scheduling
+8. Secure Login and Role-Based Access
 
 
-
-🏗️ SYSTEM ARCHITECTURE:
-
-
-The system is built using a modular, scalable architecture:
+ SYSTEM ARCHITECTURE:
 
 1.Frontend: React.js (or Angular/Vue)
 
@@ -69,8 +58,7 @@ The system is built using a modular, scalable architecture:
 
 5.Hosting: AWS / Azure / Heroku
 
-
-▶️ Usage:
+ Usage:
 
 1.Visit http://localhost:3000 (or appropriate port)
 
@@ -80,7 +68,8 @@ The system is built using a modular, scalable architecture:
 
 
 
-🤝 Contributing
+ Contributing:
+
 We welcome contributions from the community!
 
 1.Read our Contribution Guidelines
