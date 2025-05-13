@@ -60,7 +60,7 @@ This project aims to streamline railway operations and improve passenger experie
 
  Usage:
 
-1.Visit http://localhost:3000 (or appropriate port)
+1.Visit http://localhost/localtrain/user_auth.php (or appropriate port)
 
 2.Log in as an admin, operator, or passenger
 
